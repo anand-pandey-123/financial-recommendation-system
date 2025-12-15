@@ -1,7 +1,7 @@
 import { getCurrentContext, messageContext } from "./utils/helper.js";
 import { ApiError, GoogleGenAI } from "@google/genai";
 import { config } from "dotenv";
-import { ruleValidation } from "./utils/ruleValidation.js";
+import { ruleValidation } from "./utils/analyzer.js";
 import { SYSTEM_PROMPT } from "./utils/prompts.js";
 config();
 
